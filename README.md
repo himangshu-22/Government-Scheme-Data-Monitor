@@ -4,6 +4,8 @@ A Python + Streamlit prototype that checks a CSV of scheme application records f
 
 **Important:** The included records are synthetic examples, not real beneficiary data. This is an educational prototype, not an official government system. It does not verify identity, eligibility, or payment status.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://himangshu-22-government-scheme-data-monitor-app-r2p34z.streamlit.app/)
+
 ## Features
 
 - Upload a CSV file or use the included synthetic sample.
